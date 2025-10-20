@@ -1,0 +1,3 @@
+{"id": 1, "name": "User A", "roles": ["admin", "moderator", "editor", "viewer", "guest", "contributor"]}
+{"id": 2, "name": "User B", "roles": ["viewer"]}
+{"id": 3, "name": "User C", "roles": ["admin", "editor", "contributor", "reviewer", "approver"]}
