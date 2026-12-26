@@ -1,5 +1,7 @@
 # Natural Language SQL Interface
 
+> **Project credit** · [@disler](https://github.com/disler) authored the [original application commit](https://github.com/ThomasJMcGovern/tac-4/commit/b213a47e108627cc905a775cebe9ca4a6e278318). This copy includes a [client lockfile update](https://github.com/ThomasJMcGovern/tac-4/commit/61b8e73ece4e23f6e03fe01614991f12ddca6322).
+
 A web application that converts natural language queries to SQL using AI, built with FastAPI and Vite + TypeScript.
 
 ## Features
